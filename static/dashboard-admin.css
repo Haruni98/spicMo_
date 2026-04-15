@@ -14,10 +14,11 @@
 
 #dashboard-record-output-table{
     top: 20px;
-    width: 100%;
+    width: 90%;
     border: none;
     border-collapse: separate;
     border-radius: 5px;
+    table-layout: auto;
 }
 
 #dashboard-record-output-table caption{
@@ -49,7 +50,5 @@
 
 #dashboard-record-output-table tbody tr:hover{
     cursor: pointer;
-    color: white;
-    background-color: #1E3A8A;
 }
 

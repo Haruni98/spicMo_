@@ -1,5 +1,4 @@
-
-#dashboard-record-output{
+.dashboard-record-output{
     display: flex;
     justify-content: flex-start;
     align-items: center;
@@ -39,18 +38,9 @@
 
 
 /*..manage homeroom output table*/
-.manage-table-output{
-    display: flex;
-    
-    justify-content: center;
-    align-items: center;
-    width: 80%;
-    height: calc(100vh - 280px);
-    overflow: auto;
-}
 #manage-table{
     display: table;
-    width: 70%;
+    width: 90%;
     border: none;
     border-collapse: separate;
     border-radius: 5px;
@@ -91,7 +81,7 @@
 
 /*..homeroom allocation form*/
 form{
-    justify-self: center;
+    align-self: center;
     width: 70%;
 }
 .form-info{
@@ -136,7 +126,7 @@ form select[name ="class"]{
     height: 30px;
     border-radius: 5px;
 }
-form select[name ="stream"]{
+form select[name ="S    tream"]{
     width: 40px;
     height: 30px;
     border-radius: 5px;
@@ -145,11 +135,12 @@ form select:hover,
 form select:focus,
 form select:active{
     transform: scale(1.05);
-    border: 2px solid #1E3A8A;    
+    border: 2px solid #1E3A8A; 
+    border-radius: 5px;   
     outline: none;
 }
 
-form input[type ="button"]{
+form button{
     border: none;
     border-radius: 3px;
     padding: 10px 20px;
@@ -157,20 +148,7 @@ form input[type ="button"]{
     background-color: #1E3A8A;
     margin-top: 5px;
 }
-form input[type ="button"]:hover{
-    background-color: #3B82F6;
-    cursor: pointer;
-    transform: scale(1.05);
-}
-form input[type ="reset"]{
-    border: none;
-    border-radius: 3px;
-    padding: 10px 20px;
-    color: white;
-    background-color: #1E3A8A;
-    margin-top: 5px;
-}
-form input[type ="reset"]:hover{
+form button:hover{
     background-color: #3B82F6;
     cursor: pointer;
     transform: scale(1.05);
